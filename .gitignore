@@ -1,0 +1,54 @@
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+/config.php
+/config.local.php
+/SECURITY-REVIEW.md
+
+# Uploaded user content; keep the directory guards
+/uploads/**
+!/uploads/.htaccess
+!/uploads/index.html
+
+# Database backups and exported/private data (keep schema and migrations)
+/backups/
+/backup/
+/exports/
+/private-data/
+*.backup
+*.bak
+*.dump
+*.dump.gz
+*.sql.bak
+*.sql.gz
+*.sql.zip
+*backup*.sql
+*dump*.sql
+*.sqlite
+*.sqlite3
+*.db
+
+# Logs, temporary files, and generated caches
+*.log
+/logs/
+/tmp/
+/temp/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.phpunit.cache/
+
+# Local tooling and operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+/.vscode/
+/vendor/
+/node_modules/

@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(config\.php|database\.sql|database_migration_.*\.sql)$">
+    Require all denied
+</FilesMatch>

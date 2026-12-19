@@ -1,0 +1,203 @@
+.smart-body { background: #fff; }
+.smart-hero { position: relative; overflow: hidden; padding: 165px 0 56px; background: linear-gradient(110deg,rgba(16,43,30,.97),rgba(24,60,43,.9)),url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=80") center / cover; color: #fff; }
+.smart-hero::after { position: absolute; top: -190px; right: -80px; width: 510px; height: 510px; border: 1px solid rgba(211,239,134,.13); border-radius: 50%; content: ""; box-shadow: 0 0 0 55px rgba(211,239,134,.03),0 0 0 110px rgba(211,239,134,.025); pointer-events: none; }
+.smart-hero .container { position: relative; z-index: 1; }
+.smart-hero h1 { margin-bottom: 17px; font-family: "Manrope",sans-serif; font-size: clamp(44px,7vw,72px); font-weight: 600; letter-spacing: -2.5px; line-height: 1.08; }
+.smart-hero h1 em { color: var(--lime); font-family: var(--serif); font-weight: 400; }
+.smart-hero .container>p { max-width: 580px; margin-bottom: 26px; color: rgba(255,255,255,.75); font-size: 15px; line-height: 1.8; }
+.smart-hero-links { display: flex; flex-wrap: wrap; gap: 23px; }
+.smart-hero-links a { color: var(--lime); font-size: 12px; font-weight: 700; text-decoration: none; }
+.smart-hero-links a:hover { color: #fff; }
+.smart-hero-links span { margin-left: 5px; }
+.smart-hero-note { display: flex; align-items: center; gap: 9px; margin-top: 40px; color: rgba(255,255,255,.6); font-size: 10px; }
+.smart-hero-note span { color: var(--lime); font-size: 17px; }
+.smart-section { padding: 86px 0; scroll-margin-top: 65px; }
+.care-section,.advice-section { background: #fff; }
+.watering-section { background: var(--paper); }
+.weather-section { background: var(--forest); }
+.smart-heading { display: flex; align-items: end; justify-content: space-between; gap: 40px; margin-bottom: 38px; }
+.smart-heading .section-title { margin-bottom: 0; }
+.smart-heading>.section-copy { max-width: 420px; margin-bottom: 4px; }
+.care-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+.care-filter { display: flex; max-width: 430px; align-items: center; gap: 12px; margin: -12px 0 22px; }
+.care-filter .form-label { flex: 0 0 auto; margin: 0; color: #536453; font-size: 10px; font-weight: 700; }
+.care-filter .form-select { max-width: 210px; min-height: 39px; border-color: #e1e6dc; border-radius: 2px; font-size: 11px; }
+.care-card[hidden] { display: none; }
+.care-card { position: relative; display: flex; height: 100%; flex-direction: column; padding: 25px; border: 1px solid #e8ece4; background: #fff; transition: box-shadow .22s ease,transform .22s ease; }
+.care-card:hover { box-shadow: 0 16px 38px rgba(27,52,34,.08); transform: translateY(-3px); }
+.care-card-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 13px; }
+.care-symbol { display: grid; width: 39px; height: 39px; place-items: center; border-radius: 50%; background: var(--lime-muted); color: var(--forest); font-size: 20px; }
+.care-water-badge { padding: 7px 9px; background: #f3f6ed; color: #52713e; font-size: 9px; font-weight: 700; }
+.care-card h3 { margin-bottom: 7px; color: var(--forest); font-family: "Manrope",sans-serif; font-size: 21px; font-weight: 700; }
+.care-description { min-height: 39px; margin-bottom: 14px; color: var(--muted); font-size: 11px; line-height: 1.7; }
+.care-details { display: grid; gap: 11px; margin: 0; }
+.care-details>div { display: grid; grid-template-columns: 90px 1fr; gap: 10px; padding-top: 10px; border-top: 1px solid #eef0eb; }
+.care-details dt { color: #4b604b; font-size: 10px; font-weight: 700; }
+.care-details dt span { margin-right: 5px; color: #769656; font-size: 13px; }
+.care-details dd { margin: 0; color: #737d74; font-size: 10px; line-height: 1.7; }
+.care-action { display: inline-flex; gap: 8px; align-self: flex-start; margin-top: auto; padding-top: 18px; color: var(--forest); font-size: 10px; font-weight: 700; text-decoration: none; }
+.care-action:hover { color: #6b8f4e; }
+.watering-layout { display: grid; grid-template-columns: minmax(270px,.72fr) minmax(0,1.28fr); align-items: start; gap: 22px; }
+.smart-panel,.user-plant-card,.history-section { border: 1px solid #e7ebe3; background: #fff; }
+.add-plant-panel { padding: 23px; }
+.account-required-panel .section-copy { margin-bottom: 18px; font-size: 11px; }
+.panel-kicker { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
+.panel-icon { display: grid; width: 40px; height: 40px; flex: 0 0 40px; place-items: center; background: var(--lime-muted); color: var(--forest); font-size: 20px; }
+.panel-kicker h3 { margin: 0 0 3px; color: var(--forest); font-family: "Manrope",sans-serif; font-size: 17px; font-weight: 700; }
+.panel-kicker p { margin: 0; color: var(--muted); font-size: 10px; }
+.smart-form { display: grid; gap: 8px; }
+.smart-form .form-label,.record-watering-form .form-label,.weather-select-wrap .form-label { margin: 7px 0 0; color: #435347; font-size: 10px; font-weight: 700; }
+.smart-form .form-control,.smart-form .form-select,.record-watering-form .form-control,.weather-select-wrap .form-select { min-height: 43px; border: 1px solid #e1e6dc; border-radius: 2px; font-size: 12px; }
+.smart-form .form-control:focus,.smart-form .form-select:focus,.record-watering-form .form-control:focus,.weather-select-wrap .form-select:focus { border-color: #85a66d; box-shadow: 0 0 0 .2rem rgba(95,133,66,.12); }
+.optional-label { color: #939b93; font-size: 9px; font-weight: 400; }
+.smart-form-hint { margin: 4px 0 7px; color: #818a81; font-size: 9px; line-height: 1.6; }
+.watering-list { min-width: 0; }
+.list-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.list-heading .eyebrow { margin-bottom: 4px; font-size: 8px; }
+.list-heading h3 { margin: 0; color: var(--forest); font-family: "Manrope",sans-serif; font-size: 19px; font-weight: 700; }
+.plant-count { display: inline-grid; min-width: 23px; height: 23px; place-items: center; margin-left: 5px; border-radius: 50%; background: var(--lime-muted); color: #526e3e; font-family: var(--sans); font-size: 10px; vertical-align: 2px; }
+.watering-reminder { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; padding: 12px 14px; border: 1px solid #efdfb9; background: #fff9ec; }
+.reminder-icon { color: #967131; font-size: 17px; }
+.watering-reminder strong { color: #72531e; font-size: 10px; }
+.watering-reminder p { margin: 3px 0 0; color: #806b43; font-size: 9px; line-height: 1.6; }
+.list-heading-mark { color: #7f9b66; font-size: 25px; }
+.empty-watering { display: grid; min-height: 230px; align-content: center; justify-items: center; padding: 25px; border: 1px dashed #cbd4c3; color: #778177; text-align: center; }
+.empty-watering>span { margin-bottom: 9px; color: #8ba66e; font-size: 27px; }
+.empty-watering strong { color: var(--forest); font-family: "Manrope",sans-serif; font-size: 15px; }
+.empty-watering p { max-width: 270px; margin: 7px 0 0; font-size: 10px; line-height: 1.7; }
+.user-plant-card { position: relative; margin-bottom: 12px; padding: 18px; }
+.user-plant-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.plant-type-label { display: block; margin-bottom: 3px; color: #768a67; font-size: 8px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+.user-plant-heading h4 { margin: 0; color: var(--forest); font-family: "Manrope",sans-serif; font-size: 16px; font-weight: 700; }
+.watering-status { flex: 0 0 auto; padding: 6px 8px; background: #eff5e9; color: #4d703a; font-size: 9px; font-weight: 700; }
+.watering-status-soon { background: #fff3dc; color: #946221; }
+.plant-dates { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 13px 0; color: #818a81; font-size: 9px; }
+.plant-dates strong { display: block; margin-top: 3px; color: #344a37; font-size: 10px; }
+.record-watering-form { display: grid; grid-template-columns: 1fr 1fr auto; align-items: end; gap: 10px; padding-top: 12px; border-top: 1px solid #edf0ea; }
+.record-watering-form>div { min-width: 0; }
+.record-watering-form .form-label { display: block; margin: 0 0 5px; font-size: 9px; }
+.record-watering-form .form-control { min-height: 38px; font-size: 10px; }
+.record-note { grid-column: 1 / 3; }
+.btn-water { min-height: 38px; border: 1px solid var(--forest); background: var(--forest); color: #fff; font-size: 9px; white-space: nowrap; }
+.btn-water:hover { border-color: #315a40; background: #315a40; color: #fff; }
+.delete-plant-form { display: flex; justify-content: flex-end; margin-top: 6px; }
+.text-button { padding: 4px 0; border: 0; background: transparent; color: #8a6c61; font-size: 9px; }
+.text-button:hover { color: #aa382f; text-decoration: underline; }
+.history-section { margin-top: 25px; padding: 21px; }
+.history-section .list-heading { margin-bottom: 10px; }
+.history-caption { color: #879087; font-size: 9px; }
+.history-empty { padding: 17px; background: #f8faf5; color: #778177; font-size: 10px; }
+.watering-history-table { margin-bottom: 0; font-size: 10px; }
+.watering-history-table th { padding: 10px; border-bottom-color: #e7ebe3; color: #8a9389; font-size: 8px; letter-spacing: .5px; }
+.watering-history-table td { padding: 10px; border-bottom-color: #eef0ec; color: #657066; }
+.watering-history-table tbody tr:last-child td { border-bottom: 0; }
+.watering-history-table .history-plant { color: var(--forest); font-weight: 700; }
+.weather-section .section-title { color: #fff; }
+.weather-section .section-title em { color: var(--lime); }
+.weather-select-wrap { width: min(100%,290px); }
+.weather-select-wrap .form-label { display: block; margin: 0 0 7px; color: rgba(255,255,255,.8); }
+.weather-select-wrap .form-select { min-height: 42px; }
+.weather-city-controls { display: flex; gap: 8px; }
+.weather-city-controls .form-select { flex: 1; }
+.weather-city-controls .btn { flex: 0 0 auto; padding: 9px 12px; font-size: 10px; }
+.weather-provider { display: block; margin-top: 6px; color: rgba(255,255,255,.52); font-size: 9px; }
+.weather-results { min-height: 190px; }
+.weather-loading { display: flex; min-height: 160px; align-items: center; justify-content: center; gap: 10px; color: rgba(255,255,255,.72); font-size: 12px; }
+.weather-spinner { width: 19px; height: 19px; border: 2px solid rgba(255,255,255,.25); border-top-color: var(--lime); border-radius: 50%; animation: weather-spin .8s linear infinite; }
+@keyframes weather-spin { to { transform: rotate(360deg); } }
+.weather-error { display: flex; min-height: 120px; align-items: center; justify-content: center; padding: 25px; border: 1px solid rgba(255,255,255,.22); background: rgba(120,25,25,.22); color: #ffe2d8; font-size: 12px; text-align: center; }
+.weather-current-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 13px; }
+.weather-location { color: #fff; font-family: "Manrope",sans-serif; font-size: 18px; font-weight: 700; }
+.weather-updated { color: rgba(255,255,255,.57); font-size: 9px; }
+.weather-current-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 10px; }
+.weather-current-card { display: flex; min-height: 105px; flex-direction: column; align-items: flex-start; justify-content: center; padding: 15px; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.055); }
+.weather-condition-card { grid-column: span 1; background: rgba(211,239,134,.13); }
+.weather-current-icon { color: var(--lime); font-size: 19px; }
+.weather-current-temperature { margin: 5px 0 1px; color: #fff; font-family: "Manrope",sans-serif; font-size: 22px; }
+.weather-current-label { color: rgba(255,255,255,.66); font-size: 9px; }
+.weather-metric-icon { color: var(--lime); font-size: 15px; }
+.weather-current-card .weather-current-label { margin-top: 7px; }
+.weather-metric-value { margin-top: 3px; color: #fff; font-family: "Manrope",sans-serif; font-size: 17px; }
+.weather-advisory { display: flex; align-items: flex-start; gap: 11px; margin: 13px 0 22px; padding: 13px 15px; border-left: 3px solid var(--lime); background: rgba(255,255,255,.07); }
+.weather-advisory-rain { border-left-color: #e9c873; background: rgba(235,201,115,.1); }
+.advisory-icon { color: var(--lime); font-size: 16px; }
+.weather-advisory p { margin: 1px 0 0; color: rgba(255,255,255,.82); font-size: 10px; line-height: 1.7; }
+.forecast-heading { margin: 0 0 11px; color: #fff; font-family: "Manrope",sans-serif; font-size: 14px; font-weight: 700; }
+.forecast-grid { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); gap: 8px; }
+.forecast-card { display: flex; min-height: 140px; flex-direction: column; align-items: center; justify-content: center; gap: 7px; padding: 10px 6px; border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.045); text-align: center; }
+.forecast-date { color: rgba(255,255,255,.68); font-size: 8px; }
+.forecast-icon { color: var(--lime); font-size: 20px; }
+.forecast-condition { min-height: 22px; color: rgba(255,255,255,.75); font-size: 8px; }
+.forecast-temperature { color: #fff; font-size: 9px; white-space: nowrap; }
+.forecast-rain { color: #b6d59c; font-size: 7px; line-height: 1.4; }
+.weather-disclaimer,.weather-noscript { margin: 12px 0 0; color: rgba(255,255,255,.5); font-size: 9px; }
+.weather-noscript { color: #ffe2d8; }
+.advice-section .smart-heading { align-items: center; }
+.season-current { display: flex; max-width: 500px; gap: 13px; padding: 16px; border: 1px solid #e6ebdf; background: #f8faf5; }
+.season-current-icon { color: #789759; font-size: 22px; }
+.season-current>div>span { color: #72836b; font-size: 8px; font-weight: 700; letter-spacing: 1px; }
+.season-current p { margin: 5px 0 0; color: #647064; font-size: 10px; line-height: 1.7; }
+.calendar-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 9px; }
+.calendar-card { min-height: 109px; padding: 14px; border: 1px solid #e8ece4; background: #fff; }
+.calendar-card-current { border-color: #a7bf8f; background: #f2f7e9; }
+.calendar-month { display: block; margin-bottom: 7px; color: var(--forest); font-size: 9px; font-weight: 700; letter-spacing: .4px; }
+.calendar-card-current .calendar-month { color: #628145; }
+.calendar-card p { margin: 0; color: #727d73; font-size: 9px; line-height: 1.65; }
+.regional-note { margin: 12px 0 0; color: #868e86; font-size: 9px; line-height: 1.6; }
+.advice-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 13px; margin-top: 43px; }
+.advice-card { min-height: 210px; padding: 21px; border: 1px solid #e8ece4; background: #fff; }
+.advice-icon { display: block; margin-bottom: 15px; color: #7e9a62; font-size: 21px; }
+.advice-card .eyebrow { margin-bottom: 7px; font-size: 8px; }
+.advice-card h3 { margin-bottom: 8px; color: var(--forest); font-family: "Manrope",sans-serif; font-size: 15px; font-weight: 700; }
+.advice-card p { margin: 0; color: #727d73; font-size: 10px; line-height: 1.8; }
+.pest-guide { display: grid; grid-template-columns: .8fr 1.2fr; gap: 25px; margin-top: 18px; padding: 24px; background: var(--forest); }
+.pest-guide .eyebrow { margin-bottom: 8px; color: var(--lime); font-size: 8px; }
+.pest-guide h3 { margin-bottom: 8px; color: #fff; font-family: "Manrope",sans-serif; font-size: 18px; font-weight: 700; }
+.pest-guide>div>p { margin: 0; color: rgba(255,255,255,.65); font-size: 10px; line-height: 1.7; }
+.pest-guide ul { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.pest-guide li { padding-left: 13px; border-left: 1px solid rgba(211,239,134,.6); color: rgba(255,255,255,.73); font-size: 9px; line-height: 1.7; }
+.pest-guide li strong { color: var(--lime); }
+.smart-footer { padding: 19px 0; background: var(--forest-deep); }
+.smart-footer .container { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.smart-footer-brand { color: var(--lime); font-size: 10px; font-weight: 700; text-decoration: none; }
+.smart-footer .container>span { color: rgba(255,255,255,.52); font-size: 9px; text-align: right; }
+@media (max-width: 991.98px) {
+    .smart-body .site-nav { position: absolute; }
+    .smart-body .site-nav .navbar-collapse { padding: 12px 0 4px; }
+    .smart-heading { align-items: flex-start; flex-direction: column; gap: 18px; }
+    .watering-layout { grid-template-columns: minmax(0,1fr); }
+    .add-plant-panel { max-width: 100%; }
+    .weather-current-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+    .forecast-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+    .forecast-card { min-height: 126px; }
+}
+@media (max-width: 767.98px) {
+    .smart-hero { padding: 135px 0 40px; }
+    .smart-hero h1 { font-size: clamp(42px,10vw,62px); letter-spacing: -1.7px; }
+    .smart-hero-note { align-items: flex-start; max-width: 440px; line-height: 1.6; }
+    .smart-section { padding: 65px 0; }
+    .care-grid { grid-template-columns: minmax(0,1fr); }
+    .care-description { min-height: auto; }
+    .record-watering-form { grid-template-columns: 1fr 1fr; }
+    .record-note { grid-column: 1 / -1; }
+    .record-watering-form .btn-water { grid-column: 1 / -1; }
+    .weather-current-heading { align-items: flex-start; flex-direction: column; gap: 4px; }
+    .weather-current-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .weather-condition-card { grid-column: span 2; }
+    .forecast-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .forecast-card { min-height: 125px; }
+    .calendar-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .calendar-card { min-height: 121px; }
+    .advice-grid { grid-template-columns: minmax(0,1fr); }
+    .advice-card { min-height: auto; }
+    .pest-guide { grid-template-columns: minmax(0,1fr); gap: 18px; padding: 20px; }
+}
+@media (max-width: 420px) {
+    .user-plant-heading { flex-direction: column; }
+    .plant-dates { flex-direction: column; }
+    .smart-footer .container { align-items: flex-start; flex-direction: column; }
+    .smart-footer .container>span { text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .weather-spinner { animation-duration: 1.5s; }
+}
